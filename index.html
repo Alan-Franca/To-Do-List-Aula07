@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas RH</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main class="recipientePrincipal">
+        <header class="cabecalhoApp">
+            <h1 class="tituloApp">Gerenciados de Tarefas</h1>
+        </header>
+        <section class="secaoEntrada">
+            <input type="text" id="entradaDescricao" class="campoEntrada" placeholder="Digite a descrição da tarefa..."
+                autocomplete="off">
+            <select id="seletorPrioridade" class="campoSelecao">
+                <option value="baixa">Baixa</option>
+                <option value="media">Média</option>
+                <option value="alta">Alta</option>
+            </select>
+            <button id="botaoAdicionar" class="botaoAcao">Adicionar</button>
+        </section>
+        <section class="secaoLista">
+            <ul id="listaExibicao" class="listaTarefas"></ul>
+        </section>
+    </main>
+    <script src="scripts.js"></script>
+</body>
+
+</html>

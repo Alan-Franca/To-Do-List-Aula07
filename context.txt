@@ -1,0 +1,16 @@
+Você é um programador Full-Stack e o RH da sua empresa solicitou uma aplicação To Do List.
+
+Por facilidade e por ser um projeto extremamente simples, você ira desenvolver utilizando somente HTML, CSS e JS (SEM FRAMEWORK), utilize um armazenamento em memória para mais facilidade, e a tela deve ser reativa, ou seja, para atualizar a lista não deve ser necessário atualizar a página (Com F5 por exemplo), o sistema deve ser responsivo tanto para dispositivos móveis quanto para desktop.
+
+A estilização deve seguir um padrão minimalista e deve conter animações lineares e suaves, sem movimentos bruscos. A palheta padrão do sistema deve ser, cinza escuro e um degrade para destaque de laranja com roxo.
+
+Requisitos do sistema:
+
+Campo de Entrada: Local para digitar a descrição da tarefa.
+Seletor de Prioridade: Opções para definir a urgência (Alta, Média ou Baixa).
+Lista de Exibição: Onde as tarefas aparecem dinamicamente.
+Ação de Conclusão: Forma de marcar a tarefa como finalizada.
+
+Parâmetros de desenvolvimento: 
+
+Para parametrização na estruturação do sistema utilize boas práticas de Clean Code para evitar bagunça no código, não adicione nenhum comentário no código e TODAS as variáveis e funções devem sem nomeadas em português e utilizando o padrão Camel Case.
